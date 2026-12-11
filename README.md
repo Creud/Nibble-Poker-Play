@@ -4,4 +4,4 @@ The playable build of Nibble Poker, a community poker game for the Nibbles Adven
 
 This repo only holds the built game (one `index.html`), served with GitHub Pages. The source is private.
 
-Build: 2c58d7b
+Build: f851a72
